@@ -1,0 +1,42 @@
+Disease,Specialist,Contagious,Urgency
+Fungal infection,Dermatologist,Yes,Routine
+Allergy,Allergist / Immunologist,No,Routine
+GERD,Gastroenterologist,No,Routine
+Chronic cholestasis,Hepatologist,No,Soon
+Drug Reaction,General Physician,No,Soon
+Peptic ulcer disease,Gastroenterologist,No,Soon
+AIDS,Infectious Disease Specialist,Yes,Soon
+Diabetes,Endocrinologist,No,Soon
+Gastroenteritis,General Physician,Yes,Routine
+Bronchial Asthma,Pulmonologist,No,Soon
+Hypertension,Cardiologist,No,Soon
+Migraine,Neurologist,No,Routine
+Cervical spondylosis,Orthopedician,No,Routine
+Paralysis (brain hemorrhage),Neurologist,No,Emergency
+Jaundice,Hepatologist,No,Soon
+Malaria,General Physician,No,Soon
+Chicken pox,General Physician,Yes,Routine
+Dengue,General Physician,No,Soon
+Typhoid,General Physician,Yes,Soon
+Hepatitis A,Hepatologist,Yes,Soon
+Hepatitis B,Hepatologist,Yes,Soon
+Hepatitis C,Hepatologist,Yes,Soon
+Hepatitis D,Hepatologist,Yes,Soon
+Hepatitis E,Hepatologist,Yes,Soon
+Alcoholic hepatitis,Hepatologist,No,Soon
+Tuberculosis,Pulmonologist,Yes,Soon
+Common Cold,General Physician,Yes,Routine
+Pneumonia,Pulmonologist,Yes,Soon
+Haemorrhoids (Piles),General Surgeon,No,Routine
+Heart attack,Cardiologist,No,Emergency
+Varicose veins,Vascular Surgeon,No,Routine
+Hypothyroidism,Endocrinologist,No,Routine
+Hyperthyroidism,Endocrinologist,No,Routine
+Hypoglycemia,Endocrinologist,No,Emergency
+Osteoarthritis,Orthopedician,No,Routine
+Arthritis,Rheumatologist,No,Routine
+Vertigo (Paroxysmal Positional),ENT Specialist,No,Routine
+Acne,Dermatologist,No,Routine
+Urinary tract infection,Urologist,No,Soon
+Psoriasis,Dermatologist,No,Routine
+Impetigo,Dermatologist,Yes,Routine
