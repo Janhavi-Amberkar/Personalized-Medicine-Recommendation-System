@@ -2,6 +2,8 @@
 
 **Zidio Development internship project (Month 2).** A machine learning web app that predicts the most likely disease from a patient's symptoms and recommends medicines, precautions, diet and lifestyle tips, personalised to the patient's age, gender, pregnancy status, allergies and symptom duration.
 
+**🌐 Live app:** https://medimatch-ai-medicine-recommender.streamlit.app/
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Janhavi-Amberkar/Personalized-Medicine-Recommendation-System/blob/main/notebooks/Medicine_Recommendation_System_Model_Building.ipynb)
 
 > ⚠️ **Disclaimer:** Educational project only. It is not a medical diagnosis or prescription. Always consult a qualified doctor.
